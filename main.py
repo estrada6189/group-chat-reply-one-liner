@@ -7,7 +7,7 @@ Writes one deadpan reply (25 words or fewer) to entry.txt.
 import os
 from pathlib import Path
 
-LINE = "Motion to table this until someone admits they ate the last deviled egg on Thanksgiving 2019. I have the photo."
+LINE = "This argument is paused until someone admits eating the last two deviled eggs Mom counted, Thanksgiving 2019, 9:47 p.m. I have the photo."
 
 
 def main() -> None:
